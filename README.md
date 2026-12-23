@@ -45,7 +45,7 @@ stack
 │   └── Nix
 ├── ML-AI/
 │   ├── supervised-and-unsupervised-learning
-│   ├── artificial-naural-networks
+│   ├── artificial-neural-networks
 │   ├── nlp
 │   ├── time-series
 │   └── pca
